@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>렌더링 & 용량 계산기 (퇴근 시간 예측)</title>
+    <title>렌더링 & 용량 계산기</title>
     <style>
         /* [스타일링] 디자이너를 위한 다크 & 네온 UI */
         :root {
@@ -55,7 +55,7 @@
             display: block;
             margin-bottom: 8px;
             font-size: 14px;
-            color: #888;
+            color: #aaa; /* 라벨 색상 약간 조정 */
         }
 
         .input-row {
@@ -147,7 +147,7 @@
         </div>
 
         <div class="input-group">
-            <label>1프레임당 렌더링 시간 (Render Time per Frame)</label>
+            <label>프레임당 시간</label>
             <div class="input-row">
                 <input type="number" id="frameMin" placeholder="분 (Min)" oninput="calculate()">
                 <input type="number" id="frameSec" placeholder="초 (Sec)" oninput="calculate()">
@@ -161,11 +161,11 @@
 
         <div class="result-card">
             <div class="result-item">
-                <span class="result-label">총 프레임 수</span>
+                <span class="result-label">총 프레임</span>
                 <span class="result-value" id="totalFrames">0 Frames</span>
             </div>
             <div class="result-item">
-                <span class="result-label">예상 렌더링 소요 시간</span>
+                <span class="result-label">걸리는 총 시간 (분기준)</span>
                 <span class="result-value highlight" id="renderTime">00:00:00</span>
             </div>
             <div class="result-item">
